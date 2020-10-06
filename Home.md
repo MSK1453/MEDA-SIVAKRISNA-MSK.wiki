@@ -1,1 +1,1 @@
- 
+ Here is the list of technical are words easy to understand my research area!
