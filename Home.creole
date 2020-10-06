@@ -1,14 +1,14 @@
-=   #Literature Survey
+=   Literature Survey
 Here is the list of technical are words easy to understand my research area:- *Artificial intelligence, Blockchain, Internet of things, big data analysis security and privacy.*
 Source: Google Scholar
-= Top 5 journals & Conferences
+=   Top 5 journals & Conferences
  1. International Conference on Learning Representations 
  2. Neural Information Processing Systems 
  3. International Conference on Machine Learning (ICML) 
  4. AAAI Conference on Artificial Intelligence 
  5. Expert Systems with Applications 
 
-== Top 5 papers ( Citations)
+=   Top 5 papers ( Citations)
 
 1. A Method for Stochastic Optimization 47774
 2. Neural Machine Translation by Jointly Learning to Align and Translate 13000
