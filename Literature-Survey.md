@@ -1,0 +1,1 @@
+Here is the list of Technical words to easily understand my research area
