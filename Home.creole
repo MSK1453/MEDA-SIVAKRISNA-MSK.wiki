@@ -3,3 +3,7 @@ Here is the list of technical are words easy to understand my research area:- *A
 Source: Google Scholar
 = Top 5 journals & Conferences
  1. International Conference on Learning Representations 203
+ 2. Neural Information Processing Systems 198
+ 3. International Conference on Machine Learning (ICML) 171
+ 4. AAAI Conference on Artificial Intelligence 126
+ 5. Expert Systems with Applications 111
