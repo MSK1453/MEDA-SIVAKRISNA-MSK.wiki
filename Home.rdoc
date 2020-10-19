@@ -23,3 +23,11 @@ Source: Google Scholar
 3. Tore Hägglund
 4. Qiang Chen
 5. Amit Konar
+
+=   #TOP 5 Research Papers
+1. A Blockchain-enabled Intelligent IoT Architecture with Artificial Intelligence.
+2. The interplay between artificial intelligence and fog radio access networks.
+3. Artificial cognition for social human-robot interaction: An implementation.
+4. An Intelligent System for Video Surveillance in IoT Environments.
+5. Artificial intelligence techniques for information security risk assessment.
+
