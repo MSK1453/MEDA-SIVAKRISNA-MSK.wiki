@@ -25,7 +25,7 @@ Source: Google Scholar
 5. Amit Konar
 
 =    #TOP 5 Research Papers
-1. A Blockchain-enabled Intelligent IoT Architecture with Artificial Intelligence.
+=== 1. A Blockchain-enabled Intelligent IoT Architecture with Artificial Intelligence.
 Problems/Pains:
 Aims/Objectives: The main goal of our research is to design and develop an IoT architecture with blockchain and AI to support an effective big data analysis
 Methodology/Approach:BlockIoTIntelligence Architecture( Four Intelligence Layered structure)
