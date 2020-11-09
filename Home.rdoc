@@ -40,13 +40,15 @@ Source: Google Scholar
      === * 5)Evaluation and comparison of the performance of different blockchains in an IoT device.
 
 === 2. The interplay between artificial intelligence and fog radio access networks.
-     === #Problems/Pains: How F-RANs enable hierarchical AI to be deployed in wireless networks
-                         and how AI makes F-RANs smarter to better
-serve mobile devices. 
-     === #Aims/Objectives: 
-     === #Methodlogy & Approach:
+     === #Problems/Pains: How F-RANs enable hierarchical AI to be deployed in wireless networks and how AI makes F-RANs smarter to better serve mobile 
+                          devices. 
+     === #Aims/Objectives: How to apply the ML tools including DNNs and RL algorithms to data processing and network optimization
+     === #Methodlogy & Approach:Centralized learning-based cloud intelligence, Decentralized learning based fog Intelligence & Cross layer learning based 
+                                hierarchical intelligence.
+  
      === #Implementation/Prototyping or Data collection /Access:
-     === #Validation & Outcome:
+     === #Validation & Outcome: Caching scheme significantly reduces the average end-to-end latency ascompared to those benchmark schemes. This is due to 
+                                the fact that although caching at the fog nodes and the cloud has great potential
      === #Contribution:  
 === 3. Artificial cognition for social human-robot interaction: An implementation.
 === 4. An Intelligent System for Video Surveillance in IoT Environments.
