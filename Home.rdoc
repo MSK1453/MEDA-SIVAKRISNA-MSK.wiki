@@ -26,12 +26,12 @@ Source: Google Scholar
 
 =    #TOP 5 Research Papers
 === 1. A Blockchain-enabled Intelligent IoT Architecture with Artificial Intelligence.
-Problems/Pains:
-Aims/Objectives: The main goal of our research is to design and develop an IoT architecture with blockchain and AI to support an effective big data analysis
-Methodology/Approach:BlockIoTIntelligence Architecture( Four Intelligence Layered structure)
-Implementation/prototyping or data collection/access:
-Validation and outcome:  1)Presented an experimental quantitative evaluation of BlockIoTIntelligence architecture with secure, decentralized big data analysis tasks in IoT applications and provided efficiency in terms of accuracy, centralization, security, and privacy, and latency.
-Contribution: BlockIoTIntelligence architecture can be enhanced with machine intelligence concepts such as feature extraction and scaling and
+     === Problems/Pains:
+     === Aims/Objectives: The main goal of our research is to design and develop an IoT architecture with blockchain and AI to support an effective big data analysis
+     === Methodology/Approach:BlockIoTIntelligence Architecture( Four Intelligence Layered structure)
+     === Implementation/prototyping or data collection/access:
+     === Validation and outcome:  1)Presented an experimental quantitative evaluation of BlockIoTIntelligence architecture with secure, decentralized big data analysis tasks in IoT applications and provided efficiency in terms of accuracy, centralization, security, and privacy, and latency.
+     === Contribution: BlockIoTIntelligence architecture can be enhanced with machine intelligence concepts such as feature extraction and scaling and
 classification in a decentralized way to address these issues.
 1)Survey on blockchain technology, analyzing its unique features and open challenges.
 2)Identification and analysis of the different ways of integrating IoT and blockchain.
