@@ -39,7 +39,7 @@ Source: Google Scholar
      === * 4)Study of existing blockchain–IoT platforms and applications.
      === * 5)Evaluation and comparison of the performance of different blockchains in an IoT device.
 
-2. The interplay between artificial intelligence and fog radio access networks.
+=== 2. The interplay between artificial intelligence and fog radio access networks.
 3. Artificial cognition for social human-robot interaction: An implementation.
 4. An Intelligent System for Video Surveillance in IoT Environments.
 5. Artificial intelligence techniques for information security risk assessment.
