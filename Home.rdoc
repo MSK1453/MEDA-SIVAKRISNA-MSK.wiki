@@ -40,7 +40,13 @@ Source: Google Scholar
      === * 5)Evaluation and comparison of the performance of different blockchains in an IoT device.
 
 === 2. The interplay between artificial intelligence and fog radio access networks.
-3. Artificial cognition for social human-robot interaction: An implementation.
-4. An Intelligent System for Video Surveillance in IoT Environments.
-5. Artificial intelligence techniques for information security risk assessment.
+     === #Problems/Pains:
+     === #Aims/Objectives: 
+     === #Methodlogy & Approach:
+     === #Implementation/Prototyping or Data collection /Access:
+     === #Validation & Outcome:
+     === #Contribution:  
+=== 3. Artificial cognition for social human-robot interaction: An implementation.
+=== 4. An Intelligent System for Video Surveillance in IoT Environments.
+=== 5. Artificial intelligence techniques for information security risk assessment.
 
