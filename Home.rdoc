@@ -40,8 +40,8 @@ Source: Google Scholar
      === * 5)Evaluation and comparison of the performance of different blockchains in an IoT device.
 
 === 2. The interplay between artificial intelligence and fog radio access networks.
-     === #Problems/Pains:How F-RANs enable hierarchical AI to be deployed in wireless networks
-and how AI makes F-RANs smarter to better
+     === #Problems/Pains: How F-RANs enable hierarchical AI to be deployed in wireless networks
+                         and how AI makes F-RANs smarter to better
 serve mobile devices. 
      === #Aims/Objectives: 
      === #Methodlogy & Approach:
